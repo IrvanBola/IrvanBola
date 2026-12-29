@@ -7,7 +7,11 @@
 
 ## About me
 
+<div align="justify">
+
 I build web and mobile apps, integrate APIs, and automate processes with Python. I'm a Software Engineering graduate, currently pursuing a Master's in Applied Technology focused on Artificial Intelligence, where I work on time-series modeling and optimization.
+
+</div>
 
 **Available for development projects and technical consulting.**
 
@@ -16,16 +20,26 @@ I build web and mobile apps, integrate APIs, and automate processes with Python.
 <a href="https://github.com/IrvanBola/turbofan-proyecto-b"><img align="right" width="300" src="assets/turbofan.svg" alt="Turbofan engine"></a>
 
 ### [Turbofan engine maintenance planner](https://github.com/IrvanBola/turbofan-proyecto-b)
+
+<div align="justify">
+
 Estimates how many flights an engine has left, then uses that uncertainty to build an eight-week maintenance schedule. Models are validated on engines they never saw during training.<br>
 `Python` `scikit-learn` `PuLP` `BigQuery` `DuckDB`
+
+</div>
 
 <br clear="both">
 
 <a href="https://github.com/IrvanBola/ems-functional-substitution"><img align="right" width="300" src="assets/ems.svg" alt="Predictions following a controller signal"></a>
 
 ### [AI replacement for an energy management system](https://github.com/IrvanBola/ems-functional-substitution)
+
+<div align="justify">
+
 Neural networks that reproduce the motor torque and fuel cell current outputs of a MATLAB-simulated controller. Compares TCN, GRU and LSTM models against a linear baseline across four driving cycles.<br>
 `Python` `TensorFlow` `scikit-learn` `pandas`
+
+</div>
 
 <br clear="both">
 
