@@ -53,3 +53,9 @@ Neural networks that reproduce the motor torque and fuel cell current outputs of
 ![pandas](https://img.shields.io/badge/pandas-000000?style=for-the-badge&logo=pandas&logoColor=FFA500)
 
 **Languages:** Spanish (native) · English
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=IrvanBola&amp;background=1B1816&amp;border=1B1816&amp;stroke=4A433D&amp;ring=FFA500&amp;fire=FFA500&amp;currStreakNum=FFFFFF&amp;sideNums=FFA500&amp;currStreakLabel=FFA500&amp;sideLabels=FFFFFF&amp;dates=B8B2AA&amp;border_radius=12&amp;card_width=846&amp;disable_animations=true" width="100%" alt="Total contributions, current streak and longest streak">
+</p>
