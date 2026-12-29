@@ -1,94 +1,55 @@
-<h1 align="center">
-  <span style="color:#FFA500;">Hi, I'm Irvan Bolaños</span>
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
-</h1>
-
-## **About me**
-
-<br>
-
-- 💻 Full-Stack Developer with experience in React, React Native, and Node.js.
-- 📱 Building scalable web and mobile apps, integrating APIs, and automating processes with Python.
-- 🎓 Software Engineering graduate, currently pursuing a Master’s in Applied Technology with a focus on Artificial Intelligence.
-- 🚀 Available for development projects and technical consulting.
-
-<br><br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"><b> Skills</b>
-<br>
-
-- **Front-End**:
-
-  ![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=FFA500)
-  ![React Native](https://img.shields.io/badge/React_Native-000000?style=for-the-badge&logo=react&logoColor=FFA500)
-  ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwind-css&logoColor=FFA500)
-  ![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=FFA500)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=FFA500)
-
-- **Back-End & Tools**:
-
-  ![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=FFA500)
-  ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FFA500)
-  ![Firebase](https://img.shields.io/badge/Firebase-000000?style=for-the-badge&logo=firebase&logoColor=FFA500)
-  ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=FFA500)
-
-- **Languages**:
-  - Spanish (Native)
-  - English
-
-<br><br>
-
------
-
-<br>
-
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"><b> GitHub Stats </b>
-<br>
-
-<div align="center">
-  <table>
-    <tr>
-       <td align="center">
-         <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IrvanBola&layout=compact&theme=dark&hide_border=true&langs_count=8" alt="Top Languages" />
-        </td>
-     </tr>
-     <tr>
-       <td align="center">
-         <img src="https://github-readme-streak-stats.herokuapp.com/?user=IrvanBola&theme=dark&hide_border=true" alt="GitHub Streak" />
-        </td>
-     </tr>
-   </table>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=IrvanBola&style=flat-square&color=orange" />
-</div>
-
-## <b> Social networks..!</b> <img src="https://github.com/0xAbdulKhalid/0xAbdulKhalid/raw/main/assets/mdImages/handshake.gif" width="80">
-
-<div align='left'>
-
-<ul>
-<br>
+<img src="assets/banner.svg" width="100%" alt="Irvan Bolaños, Full-Stack Developer and Applied AI. Querétaro, Mexico">
 
 <p align="center">
-  <a href="mailto:irvan.bol123@gmail.com"><img src="https://img.icons8.com/bubbles/50/000000/gmail.png" title="Gmail" alt="Gmail"/></a>
-  <a href="https://github.com/IrvanBola"><img src="https://img.icons8.com/bubbles/50/000000/github.png" title="GitHub" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/irvan-bola%C3%B1os"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" title="LinkedIn" alt="LinkedIn"/></a>
-  <br>
+  <a href="https://www.linkedin.com/in/irvan-bola%C3%B1os"><img src="https://img.shields.io/badge/LinkedIn-FFA500?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:irvan.bol123@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=FFA500" alt="Email"></a>
 </p>
 
-</ul>
-</div>
+## About me
 
-<br>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-<br>
-<br>
-<br>
+I build web and mobile apps, integrate APIs, and automate processes with Python. I'm a Software Engineering graduate, currently pursuing a Master's in Applied Technology focused on Artificial Intelligence, where I work on time-series modeling and optimization.
 
-<div align='center'>
+**Available for development projects and technical consulting.**
+
+## Featured projects
+
+<a href="https://github.com/IrvanBola/turbofan-proyecto-b"><img align="right" width="300" src="assets/turbofan.svg" alt="Turbofan engine"></a>
+
+### [Turbofan engine maintenance planner](https://github.com/IrvanBola/turbofan-proyecto-b)
+Estimates how many flights an engine has left, then uses that uncertainty to build an eight-week maintenance schedule. Models are validated on engines they never saw during training.<br>
+`Python` `scikit-learn` `PuLP` `BigQuery` `DuckDB`
+
+<br clear="both">
+
+<a href="https://github.com/IrvanBola/ems-functional-substitution"><img align="right" width="300" src="assets/ems.svg" alt="Predictions following a controller signal"></a>
+
+### [AI replacement for an energy management system](https://github.com/IrvanBola/ems-functional-substitution)
+Neural networks that reproduce the motor torque and fuel cell current outputs of a MATLAB-simulated controller. Compares TCN, GRU and LSTM models against a linear baseline across four driving cycles.<br>
+`Python` `TensorFlow` `scikit-learn` `pandas`
+
+<br clear="both">
+
+## Tech stack
+
+**Front-end & mobile**
+
+![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=FFA500)
+![React Native](https://img.shields.io/badge/React_Native-000000?style=for-the-badge&logo=react&logoColor=FFA500)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=FFA500)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=FFA500)
+![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=FFA500)
+
+**Back-end & tools**
+
+![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=FFA500)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FFA500)
+![Firebase](https://img.shields.io/badge/Firebase-000000?style=for-the-badge&logo=firebase&logoColor=FFA500)
+![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=FFA500)
+
+**Data & AI**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&logo=tensorflow&logoColor=FFA500)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=FFA500)
+![pandas](https://img.shields.io/badge/pandas-000000?style=for-the-badge&logo=pandas&logoColor=FFA500)
+
+**Languages:** Spanish (native) · English
